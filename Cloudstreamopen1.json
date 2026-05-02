@@ -1,0 +1,9 @@
+{
+  "name": "Belajar",
+  "description": "Link FB: https://facebook.com/bayustecu",
+  "iconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEg-DiWsNJTM92EbSNWXWWbk8wKtt2mUJKkpdw4zonZw&s",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://github.com/Fakeya413/belajar-3/blob/main/Cloudstreamapaya.json"
+  ]
+}
